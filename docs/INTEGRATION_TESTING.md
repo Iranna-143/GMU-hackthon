@@ -73,3 +73,45 @@
 | Complete Integration | Not Tested | Pending |
 
 **Note:** Mark tests as completed only after actual execution and verification.
+
+
+## 7. AI Model Training and Availability
+
+### Dataset Preparation
+- [ ] PlantVillage dataset downloaded.
+- [ ] Tomato disease classes selected.
+- [ ] Class names and class-index mapping verified.
+- [ ] Training, validation and test datasets prepared.
+
+### MobileNetV2 Training
+- [ ] Pre-trained MobileNetV2 loaded.
+- [ ] Image preprocessing verified.
+- [ ] Tomato classification layer created.
+- [ ] Model training completed.
+- [ ] Validation results recorded.
+- [ ] Test results recorded.
+
+### Model Files
+- [ ] tomato_mobilenetv2.keras saved.
+- [ ] class_names.json saved.
+- [ ] Model files shared with backend developer.
+
+### Prediction Testing
+- [ ] predict_disease(image_bytes) implemented.
+- [ ] Actual disease predictions verified.
+- [ ] Confidence scores verified.
+- [ ] Low-confidence handling tested.
+- [ ] Invalid image handling tested.
+- [ ] English disease labels tested.
+- [ ] Kannada disease labels tested.
+
+### Backend Integration
+- [ ] AI module imported successfully into FastAPI.
+- [ ] Image upload reaches AI service.
+- [ ] Prediction returned in agreed response format.
+- [ ] Complete frontend-to-AI workflow tested.
+
+**Current AI Model Status:** Not Started
+
+**Note:** Mark each item only after actual implementation and testing.
+
